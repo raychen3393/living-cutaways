@@ -25,3 +25,6 @@
 - `i18n/`：26 个场景的独立中文翻译包与动态文本正则规则
 - `scenes/`：画廊目录 `manifest.js` 及场景分模块源码（含泰坦尼克号、国际空间站、大型强子对撞机、哈利法塔等扩展场景）
 - `thumbs/`：画廊卡片预览缩略图
+<img width="1306" height="808" alt="image" src="https://github.com/user-attachments/assets/a97df448-a699-4dff-ba74-8621c1abce58" />
+<img width="1920" height="991" alt="image" src="https://github.com/user-attachments/assets/385fc4dd-fea6-4f8b-b1d7-2db3c87dd110" />
+<img width="1920" height="991" alt="image" src="https://github.com/user-attachments/assets/01e98178-21dd-4e98-85bd-d3f961c369de" />
